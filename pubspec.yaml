@@ -1,0 +1,22 @@
+name: taskly_app
+description: Week 14 Taskly multi-screen Flutter assignment.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.14.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/avatar.png
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
